@@ -1,5 +1,11 @@
 [
   {
+    "event_no": 2,
+    "time": "2026-11-30 15:30",
+    "kind": "PLAN",
+    "detail": "Rebalance decided on 2026-11-30: picks BSE, TECHM, ADANIPORTS, ETERNAL, ICICIBANK (Nifty 26151 vs 200-day avg 24005). Orders fill at 2026-12-01 open."
+  },
+  {
     "event_no": 1,
     "time": "2026-11-03 15:30",
     "kind": "PLAN",

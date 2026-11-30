@@ -1,7 +1,7 @@
-# Daily report — Friday 27 Nov 2026
+# Daily report — Monday 30 Nov 2026
 
 **Equity:** ₹100,000  |  **Today:** +0  |  **This week:** +0  |  **This month:** +0
-**Regime today:** risk-off (cash)
+**Regime today:** risk-on (holding stocks)
 
 ## Trades closed today
 None.
@@ -13,7 +13,7 @@ None.
 ✅ Plan arrived on time, AI check-ins working.
 
 ## What happened (log)
-- quiet day
+- `15:30` **PLAN** Rebalance decided on 2026-11-30: picks BSE, TECHM, ADANIPORTS, ETERNAL, ICICIBANK (Nifty 26151 vs 200-day avg 24005). Orders fill at 2026-12-01 open.
 
 ## Overall so far
 Trades: 0 | Win rate: None% | Profit factor: None | Net: +0 | Charges paid: 0 | Max drawdown: 0%

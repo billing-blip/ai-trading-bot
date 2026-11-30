@@ -5,99 +5,105 @@
   "ranking": [
     {
       "symbol": "BSE",
-      "return_12m_pct": 46.4,
+      "return_12m_pct": 40.3,
       "above_200d": true,
-      "close": 3665.7
-    },
-    {
-      "symbol": "ADANIPORTS",
-      "return_12m_pct": 32.0,
-      "above_200d": true,
-      "close": 1866.9
+      "close": 4052.6
     },
     {
       "symbol": "TECHM",
-      "return_12m_pct": 26.5,
+      "return_12m_pct": 35.1,
       "above_200d": true,
-      "close": 1789.1
+      "close": 950.5
     },
     {
-      "symbol": "SHRIRAMFIN",
-      "return_12m_pct": 25.4,
-      "above_200d": false,
-      "close": 884.8
-    },
-    {
-      "symbol": "TITAN",
-      "return_12m_pct": 22.4,
+      "symbol": "ADANIPORTS",
+      "return_12m_pct": 24.9,
       "above_200d": true,
-      "close": 4562.0
+      "close": 1854.0
     },
     {
-      "symbol": "BAJAJ-AUTO",
-      "return_12m_pct": 17.5,
+      "symbol": "ETERNAL",
+      "return_12m_pct": 24.4,
       "above_200d": true,
-      "close": 10540.0
+      "close": 381.8
     },
     {
-      "symbol": "JSWSTEEL",
-      "return_12m_pct": 15.4,
+      "symbol": "ICICIBANK",
+      "return_12m_pct": 22.9,
       "above_200d": true,
-      "close": 1320.0
-    },
-    {
-      "symbol": "COALINDIA",
-      "return_12m_pct": 9.8,
-      "above_200d": false,
-      "close": 408.0
-    },
-    {
-      "symbol": "HINDALCO",
-      "return_12m_pct": 9.5,
-      "above_200d": false,
-      "close": 915.75
-    },
-    {
-      "symbol": "EICHERMOT",
-      "return_12m_pct": 8.9,
-      "above_200d": true,
-      "close": 7440.0
-    },
-    {
-      "symbol": "KOTAKBANK",
-      "return_12m_pct": 8.3,
-      "above_200d": true,
-      "close": 464.65
+      "close": 1685.1
     },
     {
       "symbol": "APOLLOHOSP",
-      "return_12m_pct": 7.8,
+      "return_12m_pct": 22.8,
       "above_200d": true,
-      "close": 8440.0
+      "close": 9094.0
     },
     {
-      "symbol": "DRREDDY",
-      "return_12m_pct": 7.2,
+      "symbol": "KOTAKBANK",
+      "return_12m_pct": 22.1,
       "above_200d": true,
-      "close": 1368.3
+      "close": 511.55
+    },
+    {
+      "symbol": "TITAN",
+      "return_12m_pct": 21.2,
+      "above_200d": true,
+      "close": 4715.0
     },
     {
       "symbol": "SBIN",
-      "return_12m_pct": 7.0,
-      "above_200d": false,
-      "close": 970.25
+      "return_12m_pct": 20.8,
+      "above_200d": true,
+      "close": 1164.5
+    },
+    {
+      "symbol": "BAJAJ-AUTO",
+      "return_12m_pct": 19.1,
+      "above_200d": true,
+      "close": 10550.0
     },
     {
       "symbol": "GRASIM",
-      "return_12m_pct": 6.0,
+      "return_12m_pct": 18.2,
       "above_200d": true,
-      "close": 3090.0
+      "close": 3239.0
+    },
+    {
+      "symbol": "HINDALCO",
+      "return_12m_pct": 16.5,
+      "above_200d": false,
+      "close": 927.3
+    },
+    {
+      "symbol": "SHRIRAMFIN",
+      "return_12m_pct": 15.2,
+      "above_200d": false,
+      "close": 939.4
+    },
+    {
+      "symbol": "JSWSTEEL",
+      "return_12m_pct": 14.5,
+      "above_200d": true,
+      "close": 1332.4
+    },
+    {
+      "symbol": "EICHERMOT",
+      "return_12m_pct": 14.4,
+      "above_200d": true,
+      "close": 8070.0
     }
   ],
-  "ranking_date": "2026-11-03",
-  "risk_on": false,
-  "picks": [],
+  "ranking_date": "2026-11-30",
+  "risk_on": true,
+  "picks": [
+    "BSE",
+    "TECHM",
+    "ADANIPORTS",
+    "ETERNAL",
+    "ICICIBANK"
+  ],
   "excluded": {},
-  "next_rebalance": "2026-11-30",
-  "last_day": "2026-11-27"
+  "next_rebalance": "2026-12-31",
+  "last_day": "2026-11-30"
 }

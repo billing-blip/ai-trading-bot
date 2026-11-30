@@ -2,106 +2,106 @@
   {
     "rank": 1,
     "symbol": "BSE",
-    "return_12m_pct": 46.4,
+    "return_12m_pct": 40.3,
     "above_200d": "yes",
-    "decision": "Not bought: market below 200-day avg (cash)"
+    "decision": "BUY / HOLD"
   },
   {
     "rank": 2,
-    "symbol": "ADANIPORTS",
-    "return_12m_pct": 32.0,
+    "symbol": "TECHM",
+    "return_12m_pct": 35.1,
     "above_200d": "yes",
-    "decision": "Not bought: market below 200-day avg (cash)"
+    "decision": "BUY / HOLD"
   },
   {
     "rank": 3,
-    "symbol": "TECHM",
-    "return_12m_pct": 26.5,
+    "symbol": "ADANIPORTS",
+    "return_12m_pct": 24.9,
     "above_200d": "yes",
-    "decision": "Not bought: market below 200-day avg (cash)"
+    "decision": "BUY / HOLD"
   },
   {
     "rank": 4,
-    "symbol": "SHRIRAMFIN",
-    "return_12m_pct": 25.4,
-    "above_200d": "no",
-    "decision": "Not bought: market below 200-day avg (cash)"
+    "symbol": "ETERNAL",
+    "return_12m_pct": 24.4,
+    "above_200d": "yes",
+    "decision": "BUY / HOLD"
   },
   {
     "rank": 5,
-    "symbol": "TITAN",
-    "return_12m_pct": 22.4,
+    "symbol": "ICICIBANK",
+    "return_12m_pct": 22.9,
     "above_200d": "yes",
-    "decision": "Not bought: market below 200-day avg (cash)"
+    "decision": "BUY / HOLD"
   },
   {
     "rank": 6,
-    "symbol": "BAJAJ-AUTO",
-    "return_12m_pct": 17.5,
+    "symbol": "APOLLOHOSP",
+    "return_12m_pct": 22.8,
     "above_200d": "yes",
-    "decision": "Not bought: market below 200-day avg (cash)"
+    "decision": "Not in top 5"
   },
   {
     "rank": 7,
-    "symbol": "JSWSTEEL",
-    "return_12m_pct": 15.4,
+    "symbol": "KOTAKBANK",
+    "return_12m_pct": 22.1,
     "above_200d": "yes",
-    "decision": "Not bought: market below 200-day avg (cash)"
+    "decision": "Not in top 5"
   },
   {
     "rank": 8,
-    "symbol": "COALINDIA",
-    "return_12m_pct": 9.8,
-    "above_200d": "no",
-    "decision": "Not bought: market below 200-day avg (cash)"
+    "symbol": "TITAN",
+    "return_12m_pct": 21.2,
+    "above_200d": "yes",
+    "decision": "Not in top 5"
   },
   {
     "rank": 9,
-    "symbol": "HINDALCO",
-    "return_12m_pct": 9.5,
-    "above_200d": "no",
-    "decision": "Not bought: market below 200-day avg (cash)"
+    "symbol": "SBIN",
+    "return_12m_pct": 20.8,
+    "above_200d": "yes",
+    "decision": "Not in top 5"
   },
   {
     "rank": 10,
-    "symbol": "EICHERMOT",
-    "return_12m_pct": 8.9,
+    "symbol": "BAJAJ-AUTO",
+    "return_12m_pct": 19.1,
     "above_200d": "yes",
-    "decision": "Not bought: market below 200-day avg (cash)"
+    "decision": "Not in top 5"
   },
   {
     "rank": 11,
-    "symbol": "KOTAKBANK",
-    "return_12m_pct": 8.3,
+    "symbol": "GRASIM",
+    "return_12m_pct": 18.2,
     "above_200d": "yes",
-    "decision": "Not bought: market below 200-day avg (cash)"
+    "decision": "Not in top 5"
   },
   {
     "rank": 12,
-    "symbol": "APOLLOHOSP",
-    "return_12m_pct": 7.8,
-    "above_200d": "yes",
-    "decision": "Not bought: market below 200-day avg (cash)"
+    "symbol": "HINDALCO",
+    "return_12m_pct": 16.5,
+    "above_200d": "no",
+    "decision": "Skipped: below its own 200-day avg"
   },
   {
     "rank": 13,
-    "symbol": "DRREDDY",
-    "return_12m_pct": 7.2,
-    "above_200d": "yes",
-    "decision": "Not bought: market below 200-day avg (cash)"
+    "symbol": "SHRIRAMFIN",
+    "return_12m_pct": 15.2,
+    "above_200d": "no",
+    "decision": "Skipped: below its own 200-day avg"
   },
   {
     "rank": 14,
-    "symbol": "SBIN",
-    "return_12m_pct": 7.0,
-    "above_200d": "no",
-    "decision": "Not bought: market below 200-day avg (cash)"
+    "symbol": "JSWSTEEL",
+    "return_12m_pct": 14.5,
+    "above_200d": "yes",
+    "decision": "Not in top 5"
   },
   {
     "rank": 15,
-    "symbol": "GRASIM",
-    "return_12m_pct": 6.0,
+    "symbol": "EICHERMOT",
+    "return_12m_pct": 14.4,
     "above_200d": "yes",
-    "decision": "Not bought: market below 200-day avg (cash)"
+    "decision": "Not in top 5"
   }
 ]
