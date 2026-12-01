@@ -1,5 +1,35 @@
 [
   {
+    "event_no": 7,
+    "time": "2026-12-01 09:15",
+    "kind": "ENTRY",
+    "detail": "BUY 11 ICICIBANK @ 1650.52 (momentum_12m, stop 1451.74, target None)"
+  },
+  {
+    "event_no": 6,
+    "time": "2026-12-01 09:15",
+    "kind": "ENTRY",
+    "detail": "BUY 50 ETERNAL @ 382.19 (momentum_12m, stop 336.16, target None)"
+  },
+  {
+    "event_no": 5,
+    "time": "2026-12-01 09:15",
+    "kind": "ENTRY",
+    "detail": "BUY 10 ADANIPORTS @ 1865.93 (momentum_12m, stop 1641.2, target None)"
+  },
+  {
+    "event_no": 4,
+    "time": "2026-12-01 09:15",
+    "kind": "ENTRY",
+    "detail": "BUY 20 TECHM @ 950.98 (momentum_12m, stop 836.44, target None)"
+  },
+  {
+    "event_no": 3,
+    "time": "2026-12-01 09:15",
+    "kind": "ENTRY",
+    "detail": "BUY 4 BSE @ 4037.02 (momentum_12m, stop 3550.8, target None)"
+  },
+  {
     "event_no": 2,
     "time": "2026-11-30 15:30",
     "kind": "PLAN",

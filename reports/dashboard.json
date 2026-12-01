@@ -1,11 +1,11 @@
 {
-  "updated": "2026-11-30",
-  "equity": 100000,
+  "updated": "2026-12-01",
+  "equity": 98897.55,
   "pnl": {
-    "equity": 100000,
-    "day": 0,
-    "week": 0,
-    "month": 0
+    "equity": 98897.55,
+    "day": -1102.45,
+    "week": -1102.45,
+    "month": -1102.45
   },
   "stats": {
     "trades": 0,
@@ -126,9 +126,111 @@
       "equity": 100000,
       "cash": 100000,
       "open_positions": 0
+    },
+    {
+      "date": "2026-12-01",
+      "equity": 98897.55,
+      "cash": 8907.8,
+      "open_positions": 5
     }
   ],
-  "open_positions": [],
+  "open_positions": [
+    {
+      "id": "289bc844",
+      "symbol": "BSE",
+      "strategy": "momentum_12m",
+      "type": "swing",
+      "qty": 4,
+      "entry_price": 4037.02,
+      "entry_time": "2026-12-01T09:15:00+05:30",
+      "stop": 3550.8,
+      "initial_stop": 3550.8,
+      "target": null,
+      "initial_risk_ps": 486.22,
+      "days_held": 1,
+      "last_price": 4080.0,
+      "last_processed": "2026-12-01T09:15:00+05:30",
+      "plan_date": null,
+      "reason": "top-5 momentum: 40.3% in 12 months",
+      "notes": ""
+    },
+    {
+      "id": "5decf5fc",
+      "symbol": "TECHM",
+      "strategy": "momentum_12m",
+      "type": "swing",
+      "qty": 20,
+      "entry_price": 950.98,
+      "entry_time": "2026-12-01T09:15:00+05:30",
+      "stop": 836.44,
+      "initial_stop": 836.44,
+      "target": null,
+      "initial_risk_ps": 114.54,
+      "days_held": 1,
+      "last_price": 924.45,
+      "last_processed": "2026-12-01T09:15:00+05:30",
+      "plan_date": null,
+      "reason": "top-5 momentum: 35.1% in 12 months",
+      "notes": ""
+    },
+    {
+      "id": "834e5e53",
+      "symbol": "ADANIPORTS",
+      "strategy": "momentum_12m",
+      "type": "swing",
+      "qty": 10,
+      "entry_price": 1865.93,
+      "entry_time": "2026-12-01T09:15:00+05:30",
+      "stop": 1641.2,
+      "initial_stop": 1641.2,
+      "target": null,
+      "initial_risk_ps": 224.73,
+      "days_held": 1,
+      "last_price": 1867.6,
+      "last_processed": "2026-12-01T09:15:00+05:30",
+      "plan_date": null,
+      "reason": "top-5 momentum: 24.9% in 12 months",
+      "notes": ""
+    },
+    {
+      "id": "23a288e4",
+      "symbol": "ETERNAL",
+      "strategy": "momentum_12m",
+      "type": "swing",
+      "qty": 50,
+      "entry_price": 382.19,
+      "entry_time": "2026-12-01T09:15:00+05:30",
+      "stop": 336.16,
+      "initial_stop": 336.16,
+      "target": null,
+      "initial_risk_ps": 46.03,
+      "days_held": 1,
+      "last_price": 373.6,
+      "last_processed": "2026-12-01T09:15:00+05:30",
+      "plan_date": null,
+      "reason": "top-5 momentum: 24.4% in 12 months",
+      "notes": ""
+    },
+    {
+      "id": "6df806a2",
+      "symbol": "ICICIBANK",
+      "strategy": "momentum_12m",
+      "type": "swing",
+      "qty": 11,
+      "entry_price": 1650.52,
+      "entry_time": "2026-12-01T09:15:00+05:30",
+      "stop": 1451.74,
+      "initial_stop": 1451.74,
+      "target": null,
+      "initial_risk_ps": 198.78,
+      "days_held": 1,
+      "last_price": 1646.0,
+      "last_processed": "2026-12-01T09:15:00+05:30",
+      "plan_date": null,
+      "reason": "top-5 momentum: 22.9% in 12 months",
+      "notes": ""
+    }
+  ],
   "recent_trades": [],
   "recent_events": [
     {
@@ -140,6 +242,31 @@
       "time": "2026-11-30T15:30:00+05:30",
       "kind": "PLAN",
       "detail": "Rebalance decided on 2026-11-30: picks BSE, TECHM, ADANIPORTS, ETERNAL, ICICIBANK (Nifty 26151 vs 200-day avg 24005). Orders fill at 2026-12-01 open."
+    },
+    {
+      "time": "2026-12-01T09:15:00+05:30",
+      "kind": "ENTRY",
+      "detail": "BUY 4 BSE @ 4037.02 (momentum_12m, stop 3550.8, target None)"
+    },
+    {
+      "time": "2026-12-01T09:15:00+05:30",
+      "kind": "ENTRY",
+      "detail": "BUY 20 TECHM @ 950.98 (momentum_12m, stop 836.44, target None)"
+    },
+    {
+      "time": "2026-12-01T09:15:00+05:30",
+      "kind": "ENTRY",
+      "detail": "BUY 10 ADANIPORTS @ 1865.93 (momentum_12m, stop 1641.2, target None)"
+    },
+    {
+      "time": "2026-12-01T09:15:00+05:30",
+      "kind": "ENTRY",
+      "detail": "BUY 50 ETERNAL @ 382.19 (momentum_12m, stop 336.16, target None)"
+    },
+    {
+      "time": "2026-12-01T09:15:00+05:30",
+      "kind": "ENTRY",
+      "detail": "BUY 11 ICICIBANK @ 1650.52 (momentum_12m, stop 1451.74, target None)"
     }
   ],
   "blocks": {},
@@ -153,6 +280,6 @@
       "zero rule breaks": true
     },
     "ready": false,
-    "days": 18
+    "days": 19
   }
 }

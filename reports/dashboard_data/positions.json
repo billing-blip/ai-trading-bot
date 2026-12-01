@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "symbol": "BSE",
+    "type": "swing",
+    "strategy": "momentum_12m",
+    "qty": 4,
+    "entry": 4037.02,
+    "last": 4080.0,
+    "stop": 3550.8,
+    "target": null,
+    "unrealized": 171.92,
+    "days": 1
+  },
+  {
+    "symbol": "TECHM",
+    "type": "swing",
+    "strategy": "momentum_12m",
+    "qty": 20,
+    "entry": 950.98,
+    "last": 924.45,
+    "stop": 836.44,
+    "target": null,
+    "unrealized": -530.6,
+    "days": 1
+  },
+  {
+    "symbol": "ADANIPORTS",
+    "type": "swing",
+    "strategy": "momentum_12m",
+    "qty": 10,
+    "entry": 1865.93,
+    "last": 1867.6,
+    "stop": 1641.2,
+    "target": null,
+    "unrealized": 16.7,
+    "days": 1
+  },
+  {
+    "symbol": "ETERNAL",
+    "type": "swing",
+    "strategy": "momentum_12m",
+    "qty": 50,
+    "entry": 382.19,
+    "last": 373.6,
+    "stop": 336.16,
+    "target": null,
+    "unrealized": -429.5,
+    "days": 1
+  },
+  {
+    "symbol": "ICICIBANK",
+    "type": "swing",
+    "strategy": "momentum_12m",
+    "qty": 11,
+    "entry": 1650.52,
+    "last": 1646.0,
+    "stop": 1451.74,
+    "target": null,
+    "unrealized": -49.72,
+    "days": 1
+  }
+]
