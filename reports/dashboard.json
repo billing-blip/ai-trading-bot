@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01",
-  "equity": 98897.55,
+  "updated": "2026-12-02",
+  "equity": 98506.97,
   "pnl": {
-    "equity": 98897.55,
-    "day": -1102.45,
-    "week": -1102.45,
-    "month": -1102.45
+    "equity": 98506.97,
+    "day": -390.58,
+    "week": -1493.03,
+    "month": -1493.03
   },
   "stats": {
     "trades": 0,
@@ -132,6 +132,12 @@
       "equity": 98897.55,
       "cash": 8907.8,
       "open_positions": 5
+    },
+    {
+      "date": "2026-12-02",
+      "equity": 98506.97,
+      "cash": 8907.8,
+      "open_positions": 5
     }
   ],
   "open_positions": [
@@ -147,8 +153,8 @@
       "initial_stop": 3550.8,
       "target": null,
       "initial_risk_ps": 486.22,
-      "days_held": 1,
-      "last_price": 4080.0,
+      "days_held": 2,
+      "last_price": 3970.0,
       "last_processed": "2026-12-01T09:15:00+05:30",
       "plan_date": null,
       "reason": "top-5 momentum: 40.3% in 12 months",
@@ -166,8 +172,8 @@
       "initial_stop": 836.44,
       "target": null,
       "initial_risk_ps": 114.54,
-      "days_held": 1,
-      "last_price": 924.45,
+      "days_held": 2,
+      "last_price": 906.5,
       "last_processed": "2026-12-01T09:15:00+05:30",
       "plan_date": null,
       "reason": "top-5 momentum: 35.1% in 12 months",
@@ -185,8 +191,8 @@
       "initial_stop": 1641.2,
       "target": null,
       "initial_risk_ps": 224.73,
-      "days_held": 1,
-      "last_price": 1867.6,
+      "days_held": 2,
+      "last_price": 1904.0,
       "last_processed": "2026-12-01T09:15:00+05:30",
       "plan_date": null,
       "reason": "top-5 momentum: 24.9% in 12 months",
@@ -204,7 +210,7 @@
       "initial_stop": 336.16,
       "target": null,
       "initial_risk_ps": 46.03,
-      "days_held": 1,
+      "days_held": 2,
       "last_price": 373.6,
       "last_processed": "2026-12-01T09:15:00+05:30",
       "plan_date": null,
@@ -223,8 +229,8 @@
       "initial_stop": 1451.74,
       "target": null,
       "initial_risk_ps": 198.78,
-      "days_held": 1,
-      "last_price": 1646.0,
+      "days_held": 2,
+      "last_price": 1650.0,
       "last_processed": "2026-12-01T09:15:00+05:30",
       "plan_date": null,
       "reason": "top-5 momentum: 22.9% in 12 months",
@@ -280,6 +286,6 @@
       "zero rule breaks": true
     },
     "ready": false,
-    "days": 19
+    "days": 20
   }
 }
