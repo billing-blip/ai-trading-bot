@@ -1,6 +1,6 @@
-# Daily report — Thursday 03 Dec 2026
+# Daily report — Friday 04 Dec 2026
 
-**Equity:** ₹98,950  |  **Today:** +443  |  **This week:** -1,050  |  **This month:** -1,050
+**Equity:** ₹98,950  |  **Today:** +0  |  **This week:** -1,050  |  **This month:** -1,050
 **Regime today:** risk-on (holding stocks)
 
 ## Trades closed today
