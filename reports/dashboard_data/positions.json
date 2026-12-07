@@ -5,11 +5,11 @@
     "strategy": "momentum_12m",
     "qty": 4,
     "entry": 4037.02,
-    "last": 4078.6,
+    "last": 4121.4,
     "stop": 3550.8,
     "target": null,
-    "unrealized": 166.32,
-    "days": 3
+    "unrealized": 337.52,
+    "days": 4
   },
   {
     "symbol": "TECHM",
@@ -17,11 +17,11 @@
     "strategy": "momentum_12m",
     "qty": 20,
     "entry": 950.98,
-    "last": 896.0,
+    "last": 913.9,
     "stop": 836.44,
     "target": null,
-    "unrealized": -1099.6,
-    "days": 3
+    "unrealized": -741.6,
+    "days": 4
   },
   {
     "symbol": "ADANIPORTS",
@@ -29,11 +29,11 @@
     "strategy": "momentum_12m",
     "qty": 10,
     "entry": 1865.93,
-    "last": 1921.9,
+    "last": 1917.0,
     "stop": 1641.2,
     "target": null,
-    "unrealized": 559.7,
-    "days": 3
+    "unrealized": 510.7,
+    "days": 4
   },
   {
     "symbol": "ETERNAL",
@@ -41,11 +41,11 @@
     "strategy": "momentum_12m",
     "qty": 50,
     "entry": 382.19,
-    "last": 375.95,
+    "last": 371.45,
     "stop": 336.16,
     "target": null,
-    "unrealized": -312.0,
-    "days": 3
+    "unrealized": -537.0,
+    "days": 4
   },
   {
     "symbol": "ICICIBANK",
@@ -53,10 +53,10 @@
     "strategy": "momentum_12m",
     "qty": 11,
     "entry": 1650.52,
-    "last": 1643.0,
+    "last": 1663.0,
     "stop": 1451.74,
     "target": null,
-    "unrealized": -82.72,
-    "days": 3
+    "unrealized": 137.28,
+    "days": 4
   }
 ]
