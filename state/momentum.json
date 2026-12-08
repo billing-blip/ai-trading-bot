@@ -1,7 +1,7 @@
 {
   "needs_initial": false,
   "paused": false,
-  "peak_equity": 100000,
+  "peak_equity": 100550.64,
   "ranking": [
     {
       "symbol": "BSE",
@@ -105,5 +105,5 @@
   ],
   "excluded": {},
   "next_rebalance": "2026-12-31",
-  "last_day": "2026-12-04"
+  "last_day": "2026-12-07"
 }
