@@ -1,6 +1,6 @@
 symbol,type,strategy,qty,entry,last,stop,target,unrealized,days
-BSE,swing,momentum_12m,4,4037.02,4078.9,3550.8,,167.52,5
-TECHM,swing,momentum_12m,20,950.98,963.05,836.44,,241.4,5
-ADANIPORTS,swing,momentum_12m,10,1865.93,1922.5,1641.2,,565.7,5
-ETERNAL,swing,momentum_12m,50,382.19,379.0,336.16,,-159.5,5
-ICICIBANK,swing,momentum_12m,11,1650.52,1652.2,1451.74,,18.48,5
+BSE,swing,momentum_12m,4,4037.02,4048.0,3550.8,,43.92,6
+TECHM,swing,momentum_12m,20,950.98,958.45,836.44,,149.4,6
+ADANIPORTS,swing,momentum_12m,10,1865.93,1907.1,1641.2,,411.7,6
+ETERNAL,swing,momentum_12m,50,382.19,379.4,336.16,,-139.5,6
+ICICIBANK,swing,momentum_12m,11,1650.52,1666.5,1451.74,,175.78,6
