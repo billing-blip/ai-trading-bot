@@ -1,6 +1,6 @@
-# Daily report — Monday 28 Dec 2026
+# Daily report — Tuesday 29 Dec 2026
 
-**Equity:** ₹99,704  |  **Today:** +0  |  **This week:** +0  |  **This month:** -296
+**Equity:** ₹100,542  |  **Today:** -128  |  **This week:** +838  |  **This month:** +542
 **Regime today:** risk-on (holding stocks)
 
 ## Trades closed today
@@ -9,11 +9,11 @@ None.
 ## Open positions
 | Stock | Type | Qty | Entry | Last | Stop | Target | Days |
 |---|---|---|---|---|---|---|---|
-| BSE | swing | 4 | 4037.02 | 4251.0 | 3550.8 | None | 18 |
-| TECHM | swing | 20 | 950.98 | 890.7 | 836.44 | None | 18 |
-| ADANIPORTS | swing | 10 | 1865.93 | 1797.3 | 1641.2 | None | 18 |
-| ETERNAL | swing | 50 | 382.19 | 407.15 | 336.16 | None | 18 |
-| ICICIBANK | swing | 11 | 1650.52 | 1630.0 | 1451.74 | None | 18 |
+| BSE | swing | 4 | 4037.02 | 4232.7 | 3550.8 | None | 20 |
+| TECHM | swing | 20 | 950.98 | 905.3 | 836.44 | None | 20 |
+| ADANIPORTS | swing | 10 | 1865.93 | 1820.0 | 1641.2 | None | 20 |
+| ETERNAL | swing | 50 | 382.19 | 412.35 | 336.16 | None | 20 |
+| ICICIBANK | swing | 11 | 1650.52 | 1642.1 | 1451.74 | None | 20 |
 
 ## Health
 ✅ Plan arrived on time, AI check-ins working.
