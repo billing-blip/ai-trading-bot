@@ -1,16 +1,16 @@
 rank,symbol,return_12m_pct,above_200d,decision
-1,BSE,40.3,yes,BUY / HOLD
-2,TECHM,35.1,yes,BUY / HOLD
-3,ADANIPORTS,24.9,yes,BUY / HOLD
-4,ETERNAL,24.4,yes,BUY / HOLD
-5,ICICIBANK,22.9,yes,BUY / HOLD
-6,APOLLOHOSP,22.8,yes,Not in top 5
-7,KOTAKBANK,22.1,yes,Not in top 5
-8,TITAN,21.2,yes,Not in top 5
-9,SBIN,20.8,yes,Not in top 5
-10,BAJAJ-AUTO,19.1,yes,Not in top 5
-11,GRASIM,18.2,yes,Not in top 5
-12,HINDALCO,16.5,no,Skipped: below its own 200-day avg
-13,SHRIRAMFIN,15.2,no,Skipped: below its own 200-day avg
-14,JSWSTEEL,14.5,yes,Not in top 5
-15,EICHERMOT,14.4,yes,Not in top 5
+1,BSE,49.9,yes,BUY / HOLD
+2,ETERNAL,45.4,yes,BUY / HOLD
+3,APOLLOHOSP,36.7,yes,BUY / HOLD
+4,ADANIPORTS,23.7,yes,BUY / HOLD
+5,SUNPHARMA,21.8,yes,BUY / HOLD
+6,KOTAKBANK,21.6,yes,Not in top 5
+7,TITAN,20.4,yes,Not in top 5
+8,JSWSTEEL,20.1,yes,Not in top 5
+9,BAJAJ-AUTO,20.0,yes,Not in top 5
+10,ICICIBANK,19.7,yes,Not in top 5
+11,EICHERMOT,17.6,yes,Not in top 5
+12,TECHM,15.3,yes,Not in top 5
+13,AXISBANK,13.8,yes,Not in top 5
+14,SBIN,13.2,yes,Not in top 5
+15,GRASIM,11.4,yes,Not in top 5

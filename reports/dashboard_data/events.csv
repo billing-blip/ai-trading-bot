@@ -1,4 +1,5 @@
 event_no,time,kind,detail
+8,2026-12-31 15:30,PLAN,"Rebalance decided on 2026-12-31: picks BSE, ETERNAL, APOLLOHOSP, ADANIPORTS, SUNPHARMA (Nifty 25310 vs 200-day avg 24033). Orders fill at 2027-01-01 open."
 7,2026-12-01 09:15,ENTRY,"BUY 11 ICICIBANK @ 1650.52 (momentum_12m, stop 1451.74, target None)"
 6,2026-12-01 09:15,ENTRY,"BUY 50 ETERNAL @ 382.19 (momentum_12m, stop 336.16, target None)"
 5,2026-12-01 09:15,ENTRY,"BUY 10 ADANIPORTS @ 1865.93 (momentum_12m, stop 1641.2, target None)"

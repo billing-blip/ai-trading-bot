@@ -1,9 +1,9 @@
 [
   {
-    "equity": 100542.26,
-    "day_pnl": 0.0,
-    "week_pnl": 838.05,
-    "month_pnl": 542.26,
+    "equity": 100875.89,
+    "day_pnl": 1491.84,
+    "week_pnl": 1171.68,
+    "month_pnl": 875.89,
     "net_pnl": 0,
     "trades": 0,
     "win_rate": null,
@@ -11,11 +11,11 @@
     "max_dd": 0,
     "open_positions": 5,
     "status": "Running",
-    "days": 38,
+    "days": 40,
     "regime": "risk-on (holding stocks)",
-    "updated": "2026-12-31 04:30",
-    "next_rebalance": "2026-12-31",
-    "ranking_date": "2026-11-30",
+    "updated": "2026-12-31 23:31",
+    "next_rebalance": "2027-01-29",
+    "ranking_date": "2026-12-31",
     "market": "Nifty above 200-day avg: holding stocks"
   }
 ]

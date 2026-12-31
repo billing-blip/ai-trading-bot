@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-30",
-  "equity": 100542.26,
+  "updated": "2026-12-31",
+  "equity": 100875.89,
   "pnl": {
-    "equity": 100542.26,
-    "day": 0.0,
-    "week": 838.05,
-    "month": 542.26
+    "equity": 100875.89,
+    "day": 1491.84,
+    "week": 1171.68,
+    "month": 875.89
   },
   "stats": {
     "trades": 0,
@@ -246,6 +246,18 @@
       "equity": 100542.26,
       "cash": 8907.8,
       "open_positions": 5
+    },
+    {
+      "date": "2026-12-30",
+      "equity": 99384.05,
+      "cash": 8907.8,
+      "open_positions": 5
+    },
+    {
+      "date": "2026-12-31",
+      "equity": 100875.89,
+      "cash": 8907.8,
+      "open_positions": 5
     }
   ],
   "open_positions": [
@@ -261,8 +273,8 @@
       "initial_stop": 3550.8,
       "target": null,
       "initial_risk_ps": 486.22,
-      "days_held": 20,
-      "last_price": 4232.7,
+      "days_held": 22,
+      "last_price": 4149.9,
       "last_processed": "2026-12-01T09:15:00+05:30",
       "plan_date": null,
       "reason": "top-5 momentum: 40.3% in 12 months",
@@ -280,8 +292,8 @@
       "initial_stop": 836.44,
       "target": null,
       "initial_risk_ps": 114.54,
-      "days_held": 20,
-      "last_price": 905.3,
+      "days_held": 22,
+      "last_price": 918.0,
       "last_processed": "2026-12-01T09:15:00+05:30",
       "plan_date": null,
       "reason": "top-5 momentum: 35.1% in 12 months",
@@ -299,8 +311,8 @@
       "initial_stop": 1641.2,
       "target": null,
       "initial_risk_ps": 224.73,
-      "days_held": 20,
-      "last_price": 1820.0,
+      "days_held": 22,
+      "last_price": 1858.0,
       "last_processed": "2026-12-01T09:15:00+05:30",
       "plan_date": null,
       "reason": "top-5 momentum: 24.9% in 12 months",
@@ -318,8 +330,8 @@
       "initial_stop": 336.16,
       "target": null,
       "initial_risk_ps": 46.03,
-      "days_held": 20,
-      "last_price": 412.35,
+      "days_held": 22,
+      "last_price": 417.0,
       "last_processed": "2026-12-01T09:15:00+05:30",
       "plan_date": null,
       "reason": "top-5 momentum: 24.4% in 12 months",
@@ -337,8 +349,8 @@
       "initial_stop": 1451.74,
       "target": null,
       "initial_risk_ps": 198.78,
-      "days_held": 20,
-      "last_price": 1642.1,
+      "days_held": 22,
+      "last_price": 1623.8,
       "last_processed": "2026-12-01T09:15:00+05:30",
       "plan_date": null,
       "reason": "top-5 momentum: 22.9% in 12 months",
@@ -381,6 +393,11 @@
       "time": "2026-12-01T09:15:00+05:30",
       "kind": "ENTRY",
       "detail": "BUY 11 ICICIBANK @ 1650.52 (momentum_12m, stop 1451.74, target None)"
+    },
+    {
+      "time": "2026-12-31T15:30:00+05:30",
+      "kind": "PLAN",
+      "detail": "Rebalance decided on 2026-12-31: picks BSE, ETERNAL, APOLLOHOSP, ADANIPORTS, SUNPHARMA (Nifty 25310 vs 200-day avg 24033). Orders fill at 2027-01-01 open."
     }
   ],
   "blocks": {},
@@ -394,6 +411,6 @@
       "zero rule breaks": true
     },
     "ready": false,
-    "days": 38
+    "days": 40
   }
 }

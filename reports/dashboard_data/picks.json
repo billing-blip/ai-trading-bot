@@ -2,105 +2,105 @@
   {
     "rank": 1,
     "symbol": "BSE",
-    "return_12m_pct": 40.3,
+    "return_12m_pct": 49.9,
     "above_200d": "yes",
     "decision": "BUY / HOLD"
   },
   {
     "rank": 2,
-    "symbol": "TECHM",
-    "return_12m_pct": 35.1,
+    "symbol": "ETERNAL",
+    "return_12m_pct": 45.4,
     "above_200d": "yes",
     "decision": "BUY / HOLD"
   },
   {
     "rank": 3,
-    "symbol": "ADANIPORTS",
-    "return_12m_pct": 24.9,
+    "symbol": "APOLLOHOSP",
+    "return_12m_pct": 36.7,
     "above_200d": "yes",
     "decision": "BUY / HOLD"
   },
   {
     "rank": 4,
-    "symbol": "ETERNAL",
-    "return_12m_pct": 24.4,
+    "symbol": "ADANIPORTS",
+    "return_12m_pct": 23.7,
     "above_200d": "yes",
     "decision": "BUY / HOLD"
   },
   {
     "rank": 5,
-    "symbol": "ICICIBANK",
-    "return_12m_pct": 22.9,
+    "symbol": "SUNPHARMA",
+    "return_12m_pct": 21.8,
     "above_200d": "yes",
     "decision": "BUY / HOLD"
   },
   {
     "rank": 6,
-    "symbol": "APOLLOHOSP",
-    "return_12m_pct": 22.8,
+    "symbol": "KOTAKBANK",
+    "return_12m_pct": 21.6,
     "above_200d": "yes",
     "decision": "Not in top 5"
   },
   {
     "rank": 7,
-    "symbol": "KOTAKBANK",
-    "return_12m_pct": 22.1,
+    "symbol": "TITAN",
+    "return_12m_pct": 20.4,
     "above_200d": "yes",
     "decision": "Not in top 5"
   },
   {
     "rank": 8,
-    "symbol": "TITAN",
-    "return_12m_pct": 21.2,
+    "symbol": "JSWSTEEL",
+    "return_12m_pct": 20.1,
     "above_200d": "yes",
     "decision": "Not in top 5"
   },
   {
     "rank": 9,
-    "symbol": "SBIN",
-    "return_12m_pct": 20.8,
+    "symbol": "BAJAJ-AUTO",
+    "return_12m_pct": 20.0,
     "above_200d": "yes",
     "decision": "Not in top 5"
   },
   {
     "rank": 10,
-    "symbol": "BAJAJ-AUTO",
-    "return_12m_pct": 19.1,
+    "symbol": "ICICIBANK",
+    "return_12m_pct": 19.7,
     "above_200d": "yes",
     "decision": "Not in top 5"
   },
   {
     "rank": 11,
-    "symbol": "GRASIM",
-    "return_12m_pct": 18.2,
+    "symbol": "EICHERMOT",
+    "return_12m_pct": 17.6,
     "above_200d": "yes",
     "decision": "Not in top 5"
   },
   {
     "rank": 12,
-    "symbol": "HINDALCO",
-    "return_12m_pct": 16.5,
-    "above_200d": "no",
-    "decision": "Skipped: below its own 200-day avg"
+    "symbol": "TECHM",
+    "return_12m_pct": 15.3,
+    "above_200d": "yes",
+    "decision": "Not in top 5"
   },
   {
     "rank": 13,
-    "symbol": "SHRIRAMFIN",
-    "return_12m_pct": 15.2,
-    "above_200d": "no",
-    "decision": "Skipped: below its own 200-day avg"
+    "symbol": "AXISBANK",
+    "return_12m_pct": 13.8,
+    "above_200d": "yes",
+    "decision": "Not in top 5"
   },
   {
     "rank": 14,
-    "symbol": "JSWSTEEL",
-    "return_12m_pct": 14.5,
+    "symbol": "SBIN",
+    "return_12m_pct": 13.2,
     "above_200d": "yes",
     "decision": "Not in top 5"
   },
   {
     "rank": 15,
-    "symbol": "EICHERMOT",
-    "return_12m_pct": 14.4,
+    "symbol": "GRASIM",
+    "return_12m_pct": 11.4,
     "above_200d": "yes",
     "decision": "Not in top 5"
   }

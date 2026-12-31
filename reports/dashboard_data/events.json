@@ -1,5 +1,11 @@
 [
   {
+    "event_no": 8,
+    "time": "2026-12-31 15:30",
+    "kind": "PLAN",
+    "detail": "Rebalance decided on 2026-12-31: picks BSE, ETERNAL, APOLLOHOSP, ADANIPORTS, SUNPHARMA (Nifty 25310 vs 200-day avg 24033). Orders fill at 2027-01-01 open."
+  },
+  {
     "event_no": 7,
     "time": "2026-12-01 09:15",
     "kind": "ENTRY",

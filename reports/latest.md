@@ -1,6 +1,6 @@
-# Daily report — Wednesday 30 Dec 2026
+# Daily report — Thursday 31 Dec 2026
 
-**Equity:** ₹100,542  |  **Today:** +0  |  **This week:** +838  |  **This month:** +542
+**Equity:** ₹100,876  |  **Today:** +1,492  |  **This week:** +1,172  |  **This month:** +876
 **Regime today:** risk-on (holding stocks)
 
 ## Trades closed today
@@ -9,17 +9,17 @@ None.
 ## Open positions
 | Stock | Type | Qty | Entry | Last | Stop | Target | Days |
 |---|---|---|---|---|---|---|---|
-| BSE | swing | 4 | 4037.02 | 4232.7 | 3550.8 | None | 20 |
-| TECHM | swing | 20 | 950.98 | 905.3 | 836.44 | None | 20 |
-| ADANIPORTS | swing | 10 | 1865.93 | 1820.0 | 1641.2 | None | 20 |
-| ETERNAL | swing | 50 | 382.19 | 412.35 | 336.16 | None | 20 |
-| ICICIBANK | swing | 11 | 1650.52 | 1642.1 | 1451.74 | None | 20 |
+| BSE | swing | 4 | 4037.02 | 4149.9 | 3550.8 | None | 22 |
+| TECHM | swing | 20 | 950.98 | 918.0 | 836.44 | None | 22 |
+| ADANIPORTS | swing | 10 | 1865.93 | 1858.0 | 1641.2 | None | 22 |
+| ETERNAL | swing | 50 | 382.19 | 417.0 | 336.16 | None | 22 |
+| ICICIBANK | swing | 11 | 1650.52 | 1623.8 | 1451.74 | None | 22 |
 
 ## Health
 ✅ Plan arrived on time, AI check-ins working.
 
 ## What happened (log)
-- quiet day
+- `15:30` **PLAN** Rebalance decided on 2026-12-31: picks BSE, ETERNAL, APOLLOHOSP, ADANIPORTS, SUNPHARMA (Nifty 25310 vs 200-day avg 24033). Orders fill at 2027-01-01 open.
 
 ## Overall so far
 Trades: 0 | Win rate: None% | Profit factor: None | Net: +0 | Charges paid: 0 | Max drawdown: 0%
