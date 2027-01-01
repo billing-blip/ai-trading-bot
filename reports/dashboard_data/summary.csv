@@ -1,2 +1,2 @@
 equity,day_pnl,week_pnl,month_pnl,net_pnl,trades,win_rate,profit_factor,max_dd,open_positions,status,days,regime,updated,next_rebalance,ranking_date,market
-100562.67,-313.22,858.46,-313.22,-1085.9,2,0.0,0.0,1.09,5,Running,41,risk-on (holding stocks),2027-01-01 23:56,2027-01-29,2026-12-31,Nifty above 200-day avg: holding stocks
+100562.67,0.0,858.46,-313.22,-1085.9,2,0.0,0.0,1.09,5,Running,41,risk-on (holding stocks),2027-01-02 02:46,2027-01-29,2026-12-31,Nifty above 200-day avg: holding stocks
