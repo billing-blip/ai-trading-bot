@@ -1,5 +1,29 @@
 [
   {
+    "event_no": 12,
+    "time": "2027-01-01 09:15",
+    "kind": "ENTRY",
+    "detail": "BUY 9 SUNPHARMA @ 2138.07 (momentum_12m, stop 1880.56, target None)"
+  },
+  {
+    "event_no": 11,
+    "time": "2027-01-01 09:15",
+    "kind": "ENTRY",
+    "detail": "BUY 2 APOLLOHOSP @ 9584.79 (momentum_12m, stop 8430.4, target None)"
+  },
+  {
+    "event_no": 10,
+    "time": "2027-01-01 09:15",
+    "kind": "EXIT",
+    "detail": "SELL 11 ICICIBANK @ 1625.19 \u2014 monthly rebalance \u2014 net -334.62"
+  },
+  {
+    "event_no": 9,
+    "time": "2027-01-01 09:15",
+    "kind": "EXIT",
+    "detail": "SELL 20 TECHM @ 916.29 \u2014 monthly rebalance \u2014 net -751.28"
+  },
+  {
     "event_no": 8,
     "time": "2026-12-31 15:30",
     "kind": "PLAN",

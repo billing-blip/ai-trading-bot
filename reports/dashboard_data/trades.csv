@@ -1,1 +1,3 @@
 trade_no,exit_date,symbol,strategy,type,qty,entry,exit,net_pnl,reason
+2,2027-01-01,ICICIBANK,momentum_12m,swing,11,1650.52,1625.19,-334.62,monthly rebalance
+1,2027-01-01,TECHM,momentum_12m,swing,20,950.98,916.29,-751.28,monthly rebalance

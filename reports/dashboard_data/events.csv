@@ -1,4 +1,8 @@
 event_no,time,kind,detail
+12,2027-01-01 09:15,ENTRY,"BUY 9 SUNPHARMA @ 2138.07 (momentum_12m, stop 1880.56, target None)"
+11,2027-01-01 09:15,ENTRY,"BUY 2 APOLLOHOSP @ 9584.79 (momentum_12m, stop 8430.4, target None)"
+10,2027-01-01 09:15,EXIT,SELL 11 ICICIBANK @ 1625.19 — monthly rebalance — net -334.62
+9,2027-01-01 09:15,EXIT,SELL 20 TECHM @ 916.29 — monthly rebalance — net -751.28
 8,2026-12-31 15:30,PLAN,"Rebalance decided on 2026-12-31: picks BSE, ETERNAL, APOLLOHOSP, ADANIPORTS, SUNPHARMA (Nifty 25310 vs 200-day avg 24033). Orders fill at 2027-01-01 open."
 7,2026-12-01 09:15,ENTRY,"BUY 11 ICICIBANK @ 1650.52 (momentum_12m, stop 1451.74, target None)"
 6,2026-12-01 09:15,ENTRY,"BUY 50 ETERNAL @ 382.19 (momentum_12m, stop 336.16, target None)"

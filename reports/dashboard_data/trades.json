@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "trade_no": 2,
+    "exit_date": "2027-01-01",
+    "symbol": "ICICIBANK",
+    "strategy": "momentum_12m",
+    "type": "swing",
+    "qty": 11,
+    "entry": 1650.52,
+    "exit": 1625.19,
+    "net_pnl": -334.62,
+    "reason": "monthly rebalance"
+  },
+  {
+    "trade_no": 1,
+    "exit_date": "2027-01-01",
+    "symbol": "TECHM",
+    "strategy": "momentum_12m",
+    "type": "swing",
+    "qty": 20,
+    "entry": 950.98,
+    "exit": 916.29,
+    "net_pnl": -751.28,
+    "reason": "monthly rebalance"
+  }
+]
